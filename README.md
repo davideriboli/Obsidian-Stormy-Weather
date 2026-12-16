@@ -4,7 +4,7 @@ A dual-mode (**Day & Night**), low-eye-strain [Nord](https://www.nordtheme.com/d
 
 Created by **[Davide Riboli](https://davideriboli.net)** (personal website and newsletter on Substack).
 
-![Stormy Weather Night overview in Obsidian](screenshots/overview-night.png)
+![Stormy Weather Day & Night overview in Obsidian](screenshot.png)
 
 ## Design & Palette
 
@@ -73,11 +73,15 @@ The stylesheet references locally installed fonts and falls back gracefully to s
 
 ## Screenshots
 
-All screenshots below were captured directly from Obsidian in **Light (Day)** and **Dark (Night)** modes at **16:9** aspect ratio (`1440×810`) using a sample Linux reference vault (`screenshot.png` in the repository root provides the `512×288` 16:9 Day & Night preview thumbnail for the Obsidian Community Themes directory).
+All screenshots below were captured directly from Obsidian in **Light (Day)** and **Dark (Night)** modes at **16:9** aspect ratio (`1440×810`) using a sample Linux reference vault (`screenshot.png` in the repository root provides the `512×288` 16:9 diagonal Day & Night preview shown above and used in the Obsidian Community Themes directory).
 
 ### Stormy Weather Day — Overview
 
 ![Stormy Weather Day overview in Obsidian](screenshots/overview-day.png)
+
+### Stormy Weather Night — Overview
+
+![Stormy Weather Night overview in Obsidian](screenshots/overview-night.png)
 
 ### Long-Form Reading & Outline (Night)
 
